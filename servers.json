@@ -418,19 +418,6 @@
       "enabled": 1
     },
     {
-      "id": 278304,
-      "country": "Japan",
-      "ip": "118.153.226.74",
-      "hostName": "vpn808136125",
-      "userName": "vpn",
-      "userPassword": "vpn",
-      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/278304",
-      "ping": 5,
-      "downloadSpeed": 343.28,
-      "uploadSpeed": 171.64,
-      "enabled": 1
-    },
-    {
       "id": 306102,
       "country": "Korea Republic of",
       "ip": "115.91.247.102",
