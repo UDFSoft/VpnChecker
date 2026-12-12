@@ -249,6 +249,19 @@
       "enabled": 1
     },
     {
+      "id": 326502,
+      "country": "Japan",
+      "ip": "36.14.180.163",
+      "hostName": "vpn540846288",
+      "userName": "vpn",
+      "userPassword": "vpn",
+      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/326502",
+      "ping": 15,
+      "downloadSpeed": 88.17,
+      "uploadSpeed": 44.09,
+      "enabled": 1
+    },
+    {
       "id": 320483,
       "country": "Korea Republic of",
       "ip": "118.42.152.221",
@@ -366,6 +379,19 @@
       "enabled": 1
     },
     {
+      "id": 261279,
+      "country": "Korea Republic of",
+      "ip": "121.130.218.120",
+      "hostName": "vpn588530566",
+      "userName": "vpn",
+      "userPassword": "vpn",
+      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/261279",
+      "ping": 0,
+      "downloadSpeed": 476.61,
+      "uploadSpeed": 238.31,
+      "enabled": 1
+    },
+    {
       "id": 263145,
       "country": "Japan",
       "ip": "126.91.218.92",
@@ -392,16 +418,29 @@
       "enabled": 1
     },
     {
-      "id": 274853,
+      "id": 278304,
       "country": "Japan",
-      "ip": "60.69.234.104",
-      "hostName": "vpn506546218",
+      "ip": "118.153.226.74",
+      "hostName": "vpn808136125",
       "userName": "vpn",
       "userPassword": "vpn",
-      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/274853",
-      "ping": 10,
-      "downloadSpeed": 461.7,
-      "uploadSpeed": 230.85,
+      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/278304",
+      "ping": 5,
+      "downloadSpeed": 432.73,
+      "uploadSpeed": 216.37,
+      "enabled": 1
+    },
+    {
+      "id": 13421,
+      "country": "Japan",
+      "ip": "219.100.37.28",
+      "hostName": "public-vpn-81",
+      "userName": "vpn",
+      "userPassword": "vpn",
+      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/13421",
+      "ping": 8,
+      "downloadSpeed": 174.78,
+      "uploadSpeed": 87.39,
       "enabled": 1
     },
     {
@@ -415,19 +454,6 @@
       "ping": 28,
       "downloadSpeed": 211.52,
       "uploadSpeed": 105.76,
-      "enabled": 1
-    },
-    {
-      "id": 300684,
-      "country": "Croatia (LOCAL Name: Hrvatska)",
-      "ip": "150.40.105.16",
-      "hostName": "vpn192906546",
-      "userName": "vpn",
-      "userPassword": "vpn",
-      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/300684",
-      "ping": 1,
-      "downloadSpeed": 207.34,
-      "uploadSpeed": 103.67,
       "enabled": 1
     }
   ]
