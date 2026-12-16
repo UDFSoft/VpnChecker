@@ -28,6 +28,19 @@
       "enabled": 1
     },
     {
+      "id": 331639,
+      "country": "Russian Federation",
+      "ip": "188.18.189.172",
+      "hostName": "vpn581959162",
+      "userName": "vpn",
+      "userPassword": "vpn",
+      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/331639",
+      "ping": 47,
+      "downloadSpeed": 172.67,
+      "uploadSpeed": 86.34,
+      "enabled": 1
+    },
+    {
       "id": 331636,
       "country": "Russian Federation",
       "ip": "95.25.108.63",
@@ -158,19 +171,6 @@
       "enabled": 1
     },
     {
-      "id": 331449,
-      "country": "Russian Federation",
-      "ip": "77.34.108.171",
-      "hostName": "vpn839780674",
-      "userName": "vpn",
-      "userPassword": "vpn",
-      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/331449",
-      "ping": 134,
-      "downloadSpeed": 33.31,
-      "uploadSpeed": 16.66,
-      "enabled": 1
-    },
-    {
       "id": 331354,
       "country": "Netherlands",
       "ip": "193.7.203.190",
@@ -259,19 +259,6 @@
       "ping": 10,
       "downloadSpeed": 964.91,
       "uploadSpeed": 482.46,
-      "enabled": 1
-    },
-    {
-      "id": 330463,
-      "country": "Korea Republic of",
-      "ip": "175.199.235.10",
-      "hostName": "vpn165170511",
-      "userName": "vpn",
-      "userPassword": "vpn",
-      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/330463",
-      "ping": 24,
-      "downloadSpeed": 41.77,
-      "uploadSpeed": 20.89,
       "enabled": 1
     },
     {
