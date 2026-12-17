@@ -288,19 +288,6 @@
       "enabled": 1
     },
     {
-      "id": 222082,
-      "country": "Korea Republic of",
-      "ip": "101.235.81.130",
-      "hostName": "vpn779873257",
-      "userName": "vpn",
-      "userPassword": "vpn",
-      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/222082",
-      "ping": 42,
-      "downloadSpeed": 82.34,
-      "uploadSpeed": 41.17,
-      "enabled": 1
-    },
-    {
       "id": 235505,
       "country": "Japan",
       "ip": "92.202.74.220",
