@@ -340,19 +340,6 @@
       "enabled": 1
     },
     {
-      "id": 322891,
-      "country": "Japan",
-      "ip": "61.44.151.184",
-      "hostName": "vpn815094775",
-      "userName": "vpn",
-      "userPassword": "vpn",
-      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/322891",
-      "ping": 41,
-      "downloadSpeed": 60.61,
-      "uploadSpeed": 30.31,
-      "enabled": 1
-    },
-    {
       "id": 329312,
       "country": "Japan",
       "ip": "133.32.180.119",
@@ -392,16 +379,68 @@
       "enabled": 1
     },
     {
-      "id": 280574,
-      "country": "Canada",
-      "ip": "108.160.87.138",
-      "hostName": "vpn397851595",
+      "id": 235505,
+      "country": "Japan",
+      "ip": "92.202.74.220",
+      "hostName": "vpn208519980",
       "userName": "vpn",
       "userPassword": "vpn",
-      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/280574",
-      "ping": 6,
-      "downloadSpeed": 182.23,
-      "uploadSpeed": 91.12,
+      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/235505",
+      "ping": 7,
+      "downloadSpeed": 307.68,
+      "uploadSpeed": 153.84,
+      "enabled": 1
+    },
+    {
+      "id": 252368,
+      "country": "Japan",
+      "ip": "133.32.46.220",
+      "hostName": "vpn764665879",
+      "userName": "vpn",
+      "userPassword": "vpn",
+      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/252368",
+      "ping": 51,
+      "downloadSpeed": 220.1,
+      "uploadSpeed": 110.05,
+      "enabled": 1
+    },
+    {
+      "id": 258818,
+      "country": "Korea Republic of",
+      "ip": "220.87.146.65",
+      "hostName": "vpn456908945",
+      "userName": "vpn",
+      "userPassword": "vpn",
+      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/258818",
+      "ping": 27,
+      "downloadSpeed": 66.21,
+      "uploadSpeed": 33.11,
+      "enabled": 1
+    },
+    {
+      "id": 267771,
+      "country": "Japan",
+      "ip": "106.176.25.38",
+      "hostName": "vpn352310698",
+      "userName": "vpn",
+      "userPassword": "vpn",
+      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/267771",
+      "ping": 10,
+      "downloadSpeed": 46.27,
+      "uploadSpeed": 23.14,
+      "enabled": 1
+    },
+    {
+      "id": 266380,
+      "country": "Japan",
+      "ip": "118.240.70.11",
+      "hostName": "vpn831105538",
+      "userName": "vpn",
+      "userPassword": "vpn",
+      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/266380",
+      "ping": 2,
+      "downloadSpeed": 10.06,
+      "uploadSpeed": 5.03,
       "enabled": 1
     }
   ]
