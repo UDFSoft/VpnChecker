@@ -2,19 +2,6 @@
   "type": "new",
   "servers": [
     {
-      "id": 332028,
-      "country": "Korea Republic of",
-      "ip": "125.138.159.106",
-      "hostName": "vpn299308973",
-      "userName": "vpn",
-      "userPassword": "vpn",
-      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/332028",
-      "ping": 27,
-      "downloadSpeed": 477.66,
-      "uploadSpeed": 238.83,
-      "enabled": 1
-    },
-    {
       "id": 332024,
       "country": "Korea Republic of",
       "ip": "221.166.221.45",
@@ -25,6 +12,19 @@
       "ping": 24,
       "downloadSpeed": 93.25,
       "uploadSpeed": 46.63,
+      "enabled": 1
+    },
+    {
+      "id": 332023,
+      "country": "Korea Republic of",
+      "ip": "180.182.139.209",
+      "hostName": "vpn898274948",
+      "userName": "vpn",
+      "userPassword": "vpn",
+      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/332023",
+      "ping": 32,
+      "downloadSpeed": 292.52,
+      "uploadSpeed": 146.26,
       "enabled": 1
     },
     {
@@ -145,6 +145,19 @@
       "enabled": 1
     },
     {
+      "id": 330669,
+      "country": "Korea Republic of",
+      "ip": "118.223.177.104",
+      "hostName": "vpn357390518",
+      "userName": "vpn",
+      "userPassword": "vpn",
+      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/330669",
+      "ping": 32,
+      "downloadSpeed": 484.99,
+      "uploadSpeed": 242.5,
+      "enabled": 1
+    },
+    {
       "id": 330663,
       "country": "Korea Republic of",
       "ip": "125.132.34.207",
@@ -168,19 +181,6 @@
       "ping": 28,
       "downloadSpeed": 384.47,
       "uploadSpeed": 192.24,
-      "enabled": 1
-    },
-    {
-      "id": 330108,
-      "country": "Korea Republic of",
-      "ip": "218.147.139.132",
-      "hostName": "vpn212709884",
-      "userName": "vpn",
-      "userPassword": "vpn",
-      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/330108",
-      "ping": 34,
-      "downloadSpeed": 74.84,
-      "uploadSpeed": 37.42,
       "enabled": 1
     },
     {
@@ -233,19 +233,6 @@
       "ping": 10,
       "downloadSpeed": 142.23,
       "uploadSpeed": 71.12,
-      "enabled": 1
-    },
-    {
-      "id": 328059,
-      "country": "Japan",
-      "ip": "123.221.226.185",
-      "hostName": "vpn372330604",
-      "userName": "vpn",
-      "userPassword": "vpn",
-      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/328059",
-      "ping": 11,
-      "downloadSpeed": 88.18,
-      "uploadSpeed": 44.09,
       "enabled": 1
     },
     {
@@ -327,19 +314,6 @@
       "enabled": 1
     },
     {
-      "id": 322197,
-      "country": "Korea Republic of",
-      "ip": "59.9.16.228",
-      "hostName": "vpn734807785",
-      "userName": "vpn",
-      "userPassword": "vpn",
-      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/322197",
-      "ping": 33,
-      "downloadSpeed": 422.48,
-      "uploadSpeed": 211.24,
-      "enabled": 1
-    },
-    {
       "id": 320653,
       "country": "Korea Republic of",
       "ip": "175.198.234.16",
@@ -366,19 +340,6 @@
       "enabled": 1
     },
     {
-      "id": 320641,
-      "country": "Japan",
-      "ip": "126.24.178.180",
-      "hostName": "vpn389617472",
-      "userName": "vpn",
-      "userPassword": "vpn",
-      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/320641",
-      "ping": 3,
-      "downloadSpeed": 474.12,
-      "uploadSpeed": 237.06,
-      "enabled": 1
-    },
-    {
       "id": 320475,
       "country": "Korea Republic of",
       "ip": "59.1.223.120",
@@ -402,19 +363,6 @@
       "ping": 36,
       "downloadSpeed": 451.78,
       "uploadSpeed": 225.89,
-      "enabled": 1
-    },
-    {
-      "id": 315226,
-      "country": "Japan",
-      "ip": "43.233.105.3",
-      "hostName": "vpn373113722",
-      "userName": "vpn",
-      "userPassword": "vpn",
-      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/315226",
-      "ping": 45,
-      "downloadSpeed": 28.06,
-      "uploadSpeed": 14.03,
       "enabled": 1
     }
   ]
