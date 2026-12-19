@@ -197,6 +197,19 @@
       "enabled": 1
     },
     {
+      "id": 267771,
+      "country": "Japan",
+      "ip": "106.176.25.38",
+      "hostName": "vpn352310698",
+      "userName": "vpn",
+      "userPassword": "vpn",
+      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/267771",
+      "ping": 5,
+      "downloadSpeed": 32.31,
+      "uploadSpeed": 16.16,
+      "enabled": 1
+    },
+    {
       "id": 332019,
       "country": "Korea Republic of",
       "ip": "182.220.175.209",
@@ -327,6 +340,19 @@
       "enabled": 1
     },
     {
+      "id": 332224,
+      "country": "Japan",
+      "ip": "220.150.55.117",
+      "hostName": "vpn796879904",
+      "userName": "vpn",
+      "userPassword": "vpn",
+      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/332224",
+      "ping": 0,
+      "downloadSpeed": 716.71,
+      "uploadSpeed": 358.36,
+      "enabled": 1
+    },
+    {
       "id": 314735,
       "country": "Korea Republic of",
       "ip": "211.213.23.156",
@@ -366,16 +392,29 @@
       "enabled": 1
     },
     {
-      "id": 331827,
+      "id": 325529,
       "country": "Japan",
-      "ip": "124.155.108.186",
-      "hostName": "vpn357972043",
+      "ip": "124.47.100.213",
+      "hostName": "vpn258254532",
       "userName": "vpn",
       "userPassword": "vpn",
-      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/331827",
-      "ping": 19,
-      "downloadSpeed": 176.25,
-      "uploadSpeed": 88.13,
+      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/325529",
+      "ping": 4,
+      "downloadSpeed": 84.26,
+      "uploadSpeed": 42.13,
+      "enabled": 1
+    },
+    {
+      "id": 332222,
+      "country": "Russian Federation",
+      "ip": "94.41.166.38",
+      "hostName": "vpn740769614",
+      "userName": "vpn",
+      "userPassword": "vpn",
+      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/332222",
+      "ping": 53,
+      "downloadSpeed": 37.97,
+      "uploadSpeed": 18.99,
       "enabled": 1
     },
     {
