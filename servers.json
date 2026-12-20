@@ -275,6 +275,19 @@
       "enabled": 1
     },
     {
+      "id": 300871,
+      "country": "Japan",
+      "ip": "14.14.148.93",
+      "hostName": "vpn584377130",
+      "userName": "vpn",
+      "userPassword": "vpn",
+      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/300871",
+      "ping": 2,
+      "downloadSpeed": 85.07,
+      "uploadSpeed": 42.54,
+      "enabled": 1
+    },
+    {
       "id": 300685,
       "country": "Japan",
       "ip": "126.36.176.235",
@@ -350,32 +363,6 @@
       "ping": 29,
       "downloadSpeed": 99.51,
       "uploadSpeed": 49.76,
-      "enabled": 1
-    },
-    {
-      "id": 332408,
-      "country": "Korea Republic of",
-      "ip": "121.182.144.15",
-      "hostName": "vpn927578245",
-      "userName": "vpn",
-      "userPassword": "vpn",
-      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/332408",
-      "ping": 27,
-      "downloadSpeed": 129.9,
-      "uploadSpeed": 64.95,
-      "enabled": 1
-    },
-    {
-      "id": 332407,
-      "country": "Thailand",
-      "ip": "27.130.108.70",
-      "hostName": "vpn988000699",
-      "userName": "vpn",
-      "userPassword": "vpn",
-      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/332407",
-      "ping": 4,
-      "downloadSpeed": 76.85,
-      "uploadSpeed": 38.43,
       "enabled": 1
     },
     {
@@ -457,16 +444,16 @@
       "enabled": 1
     },
     {
-      "id": 308122,
+      "id": 332309,
       "country": "Korea Republic of",
-      "ip": "49.174.213.183",
-      "hostName": "vpn535457630",
+      "ip": "121.174.42.127",
+      "hostName": "vpn559590630",
       "userName": "vpn",
       "userPassword": "vpn",
-      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/308122",
-      "ping": 50,
-      "downloadSpeed": 93.21,
-      "uploadSpeed": 46.61,
+      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/332309",
+      "ping": 24,
+      "downloadSpeed": 157.86,
+      "uploadSpeed": 78.93,
       "enabled": 1
     }
   ]
