@@ -249,6 +249,19 @@
       "enabled": 1
     },
     {
+      "id": 333286,
+      "country": "Viet Nam",
+      "ip": "183.80.218.11",
+      "hostName": "vpn178239969",
+      "userName": "vpn",
+      "userPassword": "vpn",
+      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/333286",
+      "ping": 19,
+      "downloadSpeed": 103.86,
+      "uploadSpeed": 51.93,
+      "enabled": 1
+    },
+    {
       "id": 308122,
       "country": "Korea Republic of",
       "ip": "49.174.213.183",
