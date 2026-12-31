@@ -158,29 +158,16 @@
       "enabled": 1
     },
     {
-      "id": 314229,
-      "country": "Canada",
-      "ip": "70.79.233.9",
-      "hostName": "vpn421416087",
+      "id": 279378,
+      "country": "Japan",
+      "ip": "126.79.124.253",
+      "hostName": "vpn857476380",
       "userName": "vpn",
       "userPassword": "vpn",
-      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/314229",
-      "ping": 19,
-      "downloadSpeed": 165.48,
-      "uploadSpeed": 82.74,
-      "enabled": 1
-    },
-    {
-      "id": 301662,
-      "country": "Korea Republic of",
-      "ip": "118.42.11.232",
-      "hostName": "vpn210599978",
-      "userName": "vpn",
-      "userPassword": "vpn",
-      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/301662",
-      "ping": 28,
-      "downloadSpeed": 89.07,
-      "uploadSpeed": 44.54,
+      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/279378",
+      "ping": 2,
+      "downloadSpeed": 92.47,
+      "uploadSpeed": 46.24,
       "enabled": 1
     },
     {
@@ -366,29 +353,16 @@
       "enabled": 1
     },
     {
-      "id": 13422,
+      "id": 303201,
       "country": "Japan",
-      "ip": "219.100.37.113",
-      "hostName": "public-vpn-119",
+      "ip": "60.121.223.189",
+      "hostName": "vpn673622597",
       "userName": "vpn",
       "userPassword": "vpn",
-      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/13422",
-      "ping": 22,
-      "downloadSpeed": 531.13,
-      "uploadSpeed": 265.57,
-      "enabled": 1
-    },
-    {
-      "id": 311184,
-      "country": "Korea Republic of",
-      "ip": "112.223.241.142",
-      "hostName": "vpn802629635",
-      "userName": "vpn",
-      "userPassword": "vpn",
-      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/311184",
-      "ping": 44,
-      "downloadSpeed": 333.55,
-      "uploadSpeed": 166.78,
+      "vpnConfigUrl": "https://vpn.udfsoft.com/api/v1/checker/servers/303201",
+      "ping": 4,
+      "downloadSpeed": 442.35,
+      "uploadSpeed": 221.18,
       "enabled": 1
     }
   ]
